@@ -15,9 +15,7 @@ scheduler.add_job(send_accepted_apps, 'cron', day_of_week='mon-fri', hour='9-17'
 scheduler.add_job(send_terminated_apps, 'cron', day_of_week='mon-fri', hour='9-17', minute=5)
 ```
 
-**Advanced Python Scheduler (APScheduler) Library**
-- https://github.com/agronholm/apscheduler
-
-**Reference**
+**Library: Advanced Python Scheduler (APScheduler)**
+- GitHub repo: https://github.com/agronholm/apscheduler
 - Official Documentation: https://apscheduler.readthedocs.io/en/3.x/index.html
 - APIs: https://apscheduler.readthedocs.io/en/3.x/modules/triggers/cron.html
